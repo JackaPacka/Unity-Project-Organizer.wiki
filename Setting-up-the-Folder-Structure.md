@@ -37,8 +37,26 @@ WE ARE NOT RESPONSIBLE FOR ANY FILE DELETION OR FILE CORRUPTION THAT MAY RESULT 
 
 We recommend you first backup your project if needed. The project structuring tool will call the AssetDatabase to create some folders in the Assets folder. *The folder structuring tool cannot delete files, only create them.* 
 
+When the folder(s) are created, the library will almost completely be rebuilt.
+
 ### Step one
 
-![Step one image](https://drive.google.com/file/d/1V8ToBVpdLQyV4hw3J1ZiH9is1Ej7Hhfl/view?usp=sharing)
+<img src="https://drive.google.com/uc?export=view&id=1V8ToBVpdLQyV4hw3J1ZiH9is1Ej7Hhfl" width="380" height="280" allow="autoplay">
 
 Navigate to Window/Project Organizer/Setup Folder Structure
+
+### Step two
+
+<img src="https://drive.google.com/uc?export=view&id=16D-jVViuwR1yIWkryx7P7RqN9kBAz1nK" width="216" height="356" allow="autoplay">
+
+Select the parent and sub folders which you would like to have setup. 
+
+### Step three
+
+<img src="https://drive.google.com/uc?export=view&id=1_nvnGtQtASRJl1bdbnzHWhGJyn32IIoc" width="244" height="346" allow="autoplay">
+
+Click on 'Setup Folders'.
+
+## Notes
+
+Once all of the folders are created and setup, the entire library will be rebuilt. This means for those using Git will notice a 2,000+ file changes. You can ignore it. We recommend you commit your changes immediately after running the folder structuring tool. If you seem to recieve errors about the library whenever you commit, copy the library file to your Unity project from the last commit and try again.
