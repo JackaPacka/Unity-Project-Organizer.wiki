@@ -4,7 +4,7 @@ The Unity project organizer helps you structure your Unity project.
 
 ### Why should I use this?
 
-An organized project is a good project. 
+An organized project is a happy project. 
 
 Good organization:
 - helps with team collaboration
@@ -13,7 +13,7 @@ Good organization:
 
 ## How to use
 
-Nothing here yet.
+Click here to learn how to use the [Folder Structuring Tool](https://github.com/Jacked-Up/Unity-Project-Organizer/wiki/Setting-up-the-Folder-Structure).
 
 ## Links
 
