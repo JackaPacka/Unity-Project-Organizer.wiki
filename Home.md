@@ -23,4 +23,5 @@ Nothing here yet.
 
 The Unity Project Organizer was developed by **Jacked Up Studios LLC** in the United States of America.
 
-Programmed and designed by: Jack Randolph
+Developers:
+- Jack Randolph
