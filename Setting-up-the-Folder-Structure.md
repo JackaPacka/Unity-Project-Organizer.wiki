@@ -49,7 +49,7 @@ Navigate to Window/Project Organizer/Setup Folder Structure
 
 <img src="https://drive.google.com/uc?export=view&id=16D-jVViuwR1yIWkryx7P7RqN9kBAz1nK" width="216" height="356" allow="autoplay">
 
-Select the parent and sub folders which you would like to have setup. 
+Select the parent and sub folders that you would like to have set up. 
 
 ### Step three
 
@@ -59,4 +59,6 @@ Click on 'Setup Folders'.
 
 ## Notes
 
-Once all of the folders are created and setup, the entire library will be rebuilt. This means for those using Git will notice a 2,000+ file changes. You can ignore it. We recommend you commit your changes immediately after running the folder structuring tool. If you seem to recieve errors about the library whenever you commit, copy the library file to your Unity project from the last commit and try again.
+Once all of the folders are created and set up, almost the entire library will be rebuilt. Those using Git may notice a 2,000+ file change. You can ignore it. We recommend you commit your changes immediately after running the folder structuring tool. 
+
+**If you seem to receive errors about the library whenever you commit, copy the library file to your Unity project from the last commit and try again.**
