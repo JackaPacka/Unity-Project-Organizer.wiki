@@ -40,4 +40,5 @@ We recommend you first backup your project if needed. The project structuring to
 ### Step one
 
 ![Step one image](https://drive.google.com/file/d/1V8ToBVpdLQyV4hw3J1ZiH9is1Ej7Hhfl/view?usp=sharing)
+
 Navigate to Window/Project Organizer/Setup Folder Structure
