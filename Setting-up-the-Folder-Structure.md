@@ -34,3 +34,10 @@ PLEASE MAKE SURE YOU BACKUP YOUR PROJECT/COMMIT YOUR CHANGES BEFORE YOU USE THE 
 WE ARE NOT RESPONSIBLE FOR ANY FILE DELETION OR FILE CORRUPTION THAT MAY RESULT FROM USING THE FOLDER STRUCTURE TOOL.
 
 ## Tutorial
+
+We recommend you first backup your project if needed. The project structuring tool will call the AssetDatabase to create some folders in the Assets folder. *The folder structuring tool cannot delete files, only create them.* 
+
+### Step one
+
+![Step one image](https://drive.google.com/file/d/1V8ToBVpdLQyV4hw3J1ZiH9is1Ej7Hhfl/view?usp=sharing)
+Navigate to Window/Project Organizer/Setup Folder Structure
