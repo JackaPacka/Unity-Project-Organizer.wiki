@@ -37,7 +37,9 @@ WE ARE NOT RESPONSIBLE FOR ANY FILE DELETION OR FILE CORRUPTION THAT MAY RESULT 
 
 We recommend you first backup your project if needed. The project structuring tool will call the AssetDatabase to create some folders in the Assets folder. *The folder structuring tool cannot delete files, only create them.* 
 
-When the folder(s) are created, the library will almost completely be rebuilt. **GitHub users:** If you notice that your commit is 1000+ library changes, you need to fix your .gitignore. [Watch this](https://www.youtube.com/watch?v=qpXxcvS-g3g&t=338s) amazing video created by Brackeys. The link should take you straight to the part where he talks about fixing the .gitignore.
+When the folder(s) are created, the library will almost completely be rebuilt. 
+
+**GitHub users:** If you notice that your commit is 1000+ library changes, you need to fix your .gitignore. [Watch this](https://www.youtube.com/watch?v=qpXxcvS-g3g&t=338s) amazing video created by Brackeys. The link should take you straight to the part where he talks about fixing the .gitignore.
 
 ### Step one
 
