@@ -29,15 +29,15 @@ Parent folders may also contain folders known as subfolders. These folders organ
 
 The folder structuring tool is nondestructive. This means it will not destroy any files or assets, it can only create folders.
 
-PLEASE MAKE SURE YOU BACKUP YOUR PROJECT/COMMIT YOUR CHANGES BEFORE YOU USE THE FOLDER STRUCTURE SET UP. WHILE THE FOLDER STRUCTURING TOOL WILL NEVER DELETE FOLDERS/ASSETS, IT IS BETTER TO BE SAFE THAN SORRY. **YOU HAVE BEEN WARNED.**
+PLEASE MAKE SURE YOU BACKUP YOUR PROJECT/COMMIT YOUR CHANGES BEFORE YOU USE THE FOLDER STRUCTURING TOOL. WHILE THE FOLDER STRUCTURING TOOL WILL NEVER DELETE FOLDERS OR ASSETS, IT IS BETTER TO BE SAFE THAN SORRY. **YOU HAVE BEEN WARNED.**
 
-WE ARE NOT RESPONSIBLE FOR ANY FILE DELETION OR FILE CORRUPTION THAT MAY RESULT FROM USING THE FOLDER STRUCTURE TOOL.
+WE ARE NOT RESPONSIBLE FOR ANY FILE DELETION OR FILE CORRUPTION THAT MAY RESULT FROM USING THE FOLDER STRUCTURING TOOL.
 
 ## Tutorial
 
 We recommend you first backup your project if needed. The project structuring tool will call the AssetDatabase to create some folders in the Assets folder. *The folder structuring tool cannot delete files, only create them.* 
 
-When the folder(s) are created, the library will almost completely be rebuilt.
+When the folder(s) are created, the library will almost completely be rebuilt. **GitHub users:** If you notice that your commit is 1000+ library changes, you need to fix your .gitignore. [Watch this](https://www.youtube.com/watch?v=qpXxcvS-g3g&t=338s) amazing video created by Brackeys. The link should take you straight to the part where he talks about fixing the .gitignore.
 
 ### Step one
 
@@ -57,8 +57,6 @@ Select the parent and sub folders that you would like to have set up.
 
 Click on 'Setup Folders'.
 
-## Notes
+## All done
 
-Once all of the folders are created and set up, almost the entire library will be rebuilt. Those using Git may notice a 2,000+ file change. You can ignore it. We recommend you commit your changes immediately after running the folder structuring tool. 
-
-**If you seem to receive errors about the library whenever you commit, copy the library file to your Unity project from the last commit and try again.**
+It's as simple as that.
