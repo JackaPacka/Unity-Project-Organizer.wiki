@@ -57,6 +57,6 @@ Select the parent and sub folders that you would like to have set up.
 
 Click on 'Setup Folders'.
 
-## All done
+### All done
 
 It's as simple as that.
