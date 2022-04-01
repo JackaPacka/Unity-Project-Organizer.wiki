@@ -37,7 +37,6 @@ Click here to learn how to use the [Objects Container](https://github.com/Jacked
 
 ## Credit
 
-The Unity Project Organizer was developed by **Jacked Up Studios LLC** in the United States of America.
+- [Jack Randolph](https://www.linkedin.com/in/jack-randolph-3bab86214/)
 
-Developers:
-- Jack Randolph
+Developed by Jacked Up Studios LLC in the United States of America.
