@@ -40,7 +40,7 @@ Click on 'Setup structure'.
 
 It's as simple as that.
 
-## Code Documentation
+## Documentation
 
 Creating and deleting folders is made EXTREMELY easy using the _Folder Tool_. 
 
