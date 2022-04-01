@@ -30,7 +30,10 @@ Click here to learn how to use the [Objects Container](https://github.com/Jacked
 
 ## Links
 
-Nothing here yet.
+- [Patreon](https://www.patreon.com/JackRandolph)
+- [Discord Server](https://discord.gg/pSUnvtPB7H)
+- [YouTube](https://www.youtube.com/channel/UC3RAAagF1VBFfDSLAC47qkA)
+- [Website](https://jackedupstudios.com/)
 
 ## Credit
 
