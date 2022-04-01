@@ -1,64 +1,106 @@
 ## Briefing
 
-What is a folder structure? A folder structure is a series of folders that separate your project files into categories (Ex: Models, Scripts, Textures).
+_What is a folder structure?_ 
 
-The Unity Project Organizer separates all assets into parent folders. Parent folders are located inside the assets folder.
+A folder structure is a set of folders that separate your project files into categories and subcategories (Ex: Models, Scripts, Textures, etc).
 
-Parent Folders:
-- Animations
-- Audio
-- Materials
-- Models
-- Prefabs
-- Resources
-- Scenes
-- Scripts
-- Textures
-- Shaders
-- Fonts
-- Physics
-- Editor
-- Settings
-- Plugins
-- Extensions
-- Presets
+There are two folder types: parent folders and subfolders. Parent folders are located inside the assets directory. Subfolders are located inside parent folders.
 
-Parent folders may also contain folders known as subfolders. These folders organize categories by type (Ex: Audio| Music, SFX).
+All project files should fit into at least 1 of the 17 parent folders. All of the parent folders include Animations, Audio, Materials, Models, Prefabs, Resources, Scenes, Scripts, Textures, Shaders, Fonts, Physics, Editor, Settings, Plugins, Extensions, and Presets.
+
+Subfolders can be named whatever you want. Although, the folder structuring tool window only allows you to create specific subfolders (for now).
 
 ## Warnings
 
-The folder structuring tool is nondestructive. This means it will not destroy any files or assets, it can only create folders.
+The folder structuring tool is nondestructive. This means it will not delete any folders or files, it can only create folders.
 
-PLEASE MAKE SURE YOU BACKUP YOUR PROJECT/COMMIT YOUR CHANGES BEFORE YOU USE THE FOLDER STRUCTURING TOOL. WHILE THE FOLDER STRUCTURING TOOL WILL NEVER DELETE FOLDERS OR ASSETS, IT IS BETTER TO BE SAFE THAN SORRY. **YOU HAVE BEEN WARNED.**
+PLEASE MAKE SURE YOU BACKUP YOUR PROJECT BEFORE YOU USE THE FOLDER STRUCTURING TOOL. WHILE THE FOLDER STRUCTURING TOOL WILL NEVER DELETE FOLDERS OR FILES, IT IS BETTER TO BE SAFE THAN SORRY. **YOU HAVE BEEN WARNED.**
 
 WE ARE NOT RESPONSIBLE FOR ANY FILE DELETION OR FILE CORRUPTION THAT MAY RESULT FROM USING THE FOLDER STRUCTURING TOOL.
 
 ## Tutorial
 
-We recommend you first backup your project if needed. The project structuring tool will call the AssetDatabase to create some folders in the Assets folder. *The folder structuring tool cannot delete files, only create them.* 
+We recommend you first backup your project if needed. The project structuring tool will call the AssetDatabase to create some folders in the Assets folder. _The folder structuring tool cannot delete files, only create them._
 
-When the folder(s) are created, the library will almost completely be rebuilt. 
-
-**GitHub users:** If you notice that your commit is 1000+ library changes, you need to fix your .gitignore. [Watch this](https://www.youtube.com/watch?v=qpXxcvS-g3g&t=338s) amazing video created by Brackeys. The link should take you straight to the part where he talks about fixing the .gitignore.
+**GitHub users:** If you notice that your commit is a bunch of library changes, you need to fix your .gitignore. Watch [this](https://www.youtube.com/watch?v=qpXxcvS-g3g&t=338s) amazing video created by Brackeys. The link should take you straight to the part where he talks about fixing the .gitignore.
 
 ### Step one
 
-<img src="https://drive.google.com/uc?export=view&id=1V8ToBVpdLQyV4hw3J1ZiH9is1Ej7Hhfl" width="380" height="280" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1k5t7RnK8vFQuA9ql3tEokkM8Yn1gYooE" width="698" height="443" allow="autoplay">
 
-Navigate to Window/Project Organizer/Setup Folder Structure
+Navigate to 'Window/Project Organizer/Setup Folder/Structure'.
 
 ### Step two
 
-<img src="https://drive.google.com/uc?export=view&id=16D-jVViuwR1yIWkryx7P7RqN9kBAz1nK" width="216" height="356" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1AMkzwfVR0s1ooTk4bcgF3ZvudEsnI9VH" width="306" height="516" allow="autoplay">
 
-Select the parent and sub folders that you would like to have set up. 
-
-### Step three
-
-<img src="https://drive.google.com/uc?export=view&id=1_nvnGtQtASRJl1bdbnzHWhGJyn32IIoc" width="244" height="346" allow="autoplay">
-
-Click on 'Setup Folders'.
+Click on 'Setup structure'.
 
 ### All done
 
 It's as simple as that.
+
+## Code Documentation
+
+Creating and deleting folders is made EXTREMELY easy using the _Folder Tool_. 
+
+### Notes:
+- You cannot create duplicate folders
+- Subfolders must be located inside parent folders
+- You cannot create/delete folders during play mode
+- You cannot create/delete subfolders inside subfolders
+- You can only create/delete folders inside of the assets directory
+- If you attempt to create a subfolder inside of a parent folder that doesn't exist, the parent folder will be created automatically
+
+---
+- File: FolderTool.cs
+- Namespace: JackedUp.Core
+
+| Type | Name | Description |
+| ---  | ---  | ---         |
+| constant string | ROOT_FOLDER | The root project folder |
+| static boolean | FolderExists(string path) | Returns true if the folder at the specified path exists |
+| static void | CreateFolder(ParentFolders parentFolder, string subfolderName = null) | Creates a folder at the specified path |
+| static void | DeleteFolder(ParentFolders parentFolder, string subfolderName = null) | Deletes a folder at the specified path |
+
+### Examples:
+```cs
+private void MyMethod() {
+  FolderTool.CreateFolder(ParentFolders.Models);
+}
+```
+In this example, we are creating the 'Models' parent folder.
+
+---
+```cs
+private void MyMethod() {
+  FolderTool.CreateFolder(ParentFolders.Audio, "Player");
+}
+```
+In this example, we are creating a subfolder called 'Player' inside of the 'Audio' parent folder.
+
+_Note:_ If the 'Audio' parent folder doesn't exist, it will be created.
+
+---
+```cs
+private void MyMethod() {
+  // Lets check to make sure the Assets/Animations folder exists before attempting to delete it
+  if (!FolderTool.FolderExists($"{FolderTool.ROOT_FOLDER}/{ParentFolders.Animations}"))
+    return;         
+
+  FolderTool.DeleteFolder(ParentFolders.Animations);
+}
+```
+In this example, we are deleting the 'Animations' parent folder. This includes all files inside the 'Animations' parent folder.
+
+---
+```cs
+private void MyMethod() {
+  // Lets check to make sure the Assets/Textures/Developer folder exists before attempting to delete it
+  if (!FolderTool.FolderExists($"{FolderTool.ROOT_FOLDER}/{ParentFolders.Textures}/Developer"))
+    return;         
+
+  FolderTool.DeleteFolder(ParentFolders.Textures, "Developer");
+}
+```
+In this example, we are deleting a subfolder called 'Developer' inside of the 'Textures' parent folder. This includes all files inside the 'Developer' subfolder.
