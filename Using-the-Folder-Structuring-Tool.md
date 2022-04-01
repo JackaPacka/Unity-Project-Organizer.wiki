@@ -44,7 +44,7 @@ It's as simple as that.
 
 Creating and deleting folders is made EXTREMELY easy using the _Folder Tool_. 
 
-### Notes:
+### Notes
 - You cannot create duplicate folders
 - Subfolders must be located inside parent folders
 - You cannot create/delete folders during play mode
@@ -63,7 +63,7 @@ Creating and deleting folders is made EXTREMELY easy using the _Folder Tool_.
 | static void | CreateFolder(ParentFolders parentFolder, string subfolderName = null) | Creates a folder at the specified path |
 | static void | DeleteFolder(ParentFolders parentFolder, string subfolderName = null) | Deletes a folder at the specified path |
 
-### Examples:
+### Examples
 ```cs
 private void MyMethod() {
   FolderTool.CreateFolder(ParentFolders.Models);
