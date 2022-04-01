@@ -24,7 +24,7 @@ Click here to learn how to use the [Scene Structuring Tool](https://github.com/J
 
 ### Objects Container
 
-A system for organizing objects in a scene at runtime. Objects can be set as persistent and will persist between scenes.
+A system for organizing objects in a scene at runtime. 
 
 Click here to learn how to use the [Objects Container](https://github.com/Jacked-Up/Unity-Project-Organizer/wiki/Using-the-Objects-Container).
 
