@@ -13,7 +13,23 @@ Good organization:
 
 ## How to use
 
-Click here to learn how to use the [Folder Structuring Tool](https://github.com/Jacked-Up/Unity-Project-Organizer/wiki/Setting-up-the-Folder-Structure).
+### Folder Structuring Tool
+
+A tool for creating parent folders and subfolders in your project.
+
+Click here to learn how to use the [Folder Structuring Tool](https://github.com/Jacked-Up/Unity-Project-Organizer/wiki/Using-the-Folder-Structuring-Tool).
+
+### Scene Structuring Tool
+
+A tool for creating scene folders (empty game objects) to organize the scene assets into.
+
+Click here to learn how to use the [Scene Structuring Tool](https://github.com/Jacked-Up/Unity-Project-Organizer/wiki/Using-the-Scene-Structuring-Tool).
+
+### Objects Container
+
+A system for organizing objects in a scene at runtime. Objects can be set as persistent and will persist between scenes.
+
+Click here to learn how to use the [Objects Container](https://github.com/Jacked-Up/Unity-Project-Organizer/wiki/Using-the-Objects-Container).
 
 ## Links
 
