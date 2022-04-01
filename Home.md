@@ -4,12 +4,9 @@ The Unity project organizer helps you structure your Unity project.
 
 ### Why should I use this?
 
-An organized project is a happy project. 
+A good project structure helps with team collaboration, keeps workflows more consistent, and makes implementations easier and more efficient. 
 
-Good organization:
-- helps with team collaboration
-- keeps workflows consistent
-- makes implementations efficient
+**An organized project is a happy project.**
 
 ## How to use
 
