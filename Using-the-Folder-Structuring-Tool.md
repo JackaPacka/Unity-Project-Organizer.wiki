@@ -34,7 +34,7 @@ Navigate to 'Window/Project Organizer/Setup/Folder Structure'.
 
 <img src="https://drive.google.com/uc?export=view&id=1AMkzwfVR0s1ooTk4bcgF3ZvudEsnI9VH" width="306" height="516" allow="autoplay">
 
-Click on 'Setup structure'.
+Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
 
 ### All done
 
@@ -56,12 +56,12 @@ Creating and deleting folders is made EXTREMELY easy using the _Folder Tool_.
 - File: FolderTool.cs
 - Namespace: JackedUp.Core
 
-| Type | Name | Description |
-| ---  | ---  | ---         |
-| constant string | ROOT_FOLDER | The root project folder |
-| static boolean | FolderExists(string path) | Returns true if the folder at the specified path exists |
-| static void | CreateFolder(ParentFolders parentFolder, string subfolderName = null) | Creates a folder at the specified path |
-| static void | DeleteFolder(ParentFolders parentFolder, string subfolderName = null) | Deletes a folder at the specified path |
+| Type            | Name                                                                  | Description                                             |
+| ---             | ---                                                                   | ---                                                     |
+| constant string | ROOT_FOLDER                                                           | The root project folder                                 |
+| static boolean  | FolderExists(ParentFolders parentFolder, string subfolderName = null) | Returns true if the folder at the specified path exists |
+| static void     | CreateFolder(ParentFolders parentFolder, string subfolderName = null) | Creates a folder at the specified path                  |
+| static void     | DeleteFolder(ParentFolders parentFolder, string subfolderName = null) | Deletes a folder at the specified path                  |
 
 ### Examples
 ```cs
@@ -85,7 +85,7 @@ _Note:_ If the 'Audio' parent folder doesn't exist, it will be created.
 ```cs
 private void MyMethod() {
   // Lets check to make sure the Assets/Animations folder exists before attempting to delete it
-  if (!FolderTool.FolderExists($"{FolderTool.ROOT_FOLDER}/{ParentFolders.Animations}"))
+  if (!FolderTool.FolderExists(ParentFolders.Animations)
     return;         
 
   FolderTool.DeleteFolder(ParentFolders.Animations);
@@ -97,7 +97,7 @@ In this example, we are deleting the 'Animations' parent folder. This includes a
 ```cs
 private void MyMethod() {
   // Lets check to make sure the Assets/Textures/Developer folder exists before attempting to delete it
-  if (!FolderTool.FolderExists($"{FolderTool.ROOT_FOLDER}/{ParentFolders.Textures}/Developer"))
+  if (!FolderTool.FolderExists(ParentFolders.Textures, "Developer")
     return;         
 
   FolderTool.DeleteFolder(ParentFolders.Textures, "Developer");
