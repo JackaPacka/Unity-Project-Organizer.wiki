@@ -28,7 +28,7 @@ We recommend you first backup your project if needed. The project structuring to
 
 <img src="https://drive.google.com/uc?export=view&id=1k5t7RnK8vFQuA9ql3tEokkM8Yn1gYooE" width="698" height="443" allow="autoplay">
 
-Navigate to 'Window/Project Organizer/Setup Folder/Structure'.
+Navigate to 'Window/Project Organizer/Setup/Folder Structure'.
 
 ### Step two
 
