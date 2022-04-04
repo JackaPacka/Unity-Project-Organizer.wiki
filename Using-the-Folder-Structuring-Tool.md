@@ -6,7 +6,7 @@ A folder structure is a set of folders that separate your project files into cat
 
 There are two folder types: parent folders and subfolders. Parent folders are located inside the assets directory. Subfolders are located inside parent folders.
 
-All project files should fit into at least 1 of the 17 parent folders. All of the parent folders include Animations, Audio, Materials, Models, Prefabs, Resources, Scenes, Scripts, Textures, Shaders, Fonts, Physics, Editor, Settings, Plugins, Extensions, and Presets.
+All project files should fit into at least 1 of the 17 parent folders. Parent folders: Animations, Audio, Materials, Models, Prefabs, Resources, Scenes, Scripts, Textures, Shaders, Fonts, Physics, Editor, Settings, Plugins, Extensions, and Presets.
 
 Subfolders can be named whatever you want. Although, the folder structuring tool window only allows you to create specific subfolders (for now).
 
