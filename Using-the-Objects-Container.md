@@ -44,7 +44,6 @@ It's as simple as that.
 
 ## Documentation
 
----
 - File: ObjectsContainer.cs
 - Namespace: JackedUp.Core
 
