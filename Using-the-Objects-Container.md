@@ -49,14 +49,11 @@ It's as simple as that.
 - Namespace: JackedUp.Core
 
 | Type                         | Name                                                                | Description                                                         |
-| ---                          | ---                                                                 | ---                                                                 
-                    |
-| static Transform             | RootObjectContainer                                                 | The root transform of the object containers                         
-                    |
-| static List<ObjectContainer> | ObjectContainers                                                    | A list of all of the object containers                              
-                    |
+| ---                          | ---                                                                 | --- |
+| static Transform             | RootObjectContainer                                                 | The root transform of the object containers |
+| static List<ObjectContainer> | ObjectContainers                                                    | A list of all of the object containers |
 | static ObjectContainer       | GetContainerFolderByName(string name)                               | Returns the object container with the requested name, if one exists |
-| static void                  | MoveGameObjectToContainerFolder(ContainerObject newContainerObject) | Moves the container object into its requested container           |
+| static void                  | MoveGameObjectToContainerFolder(ContainerObject newContainerObject) | Moves the container object into its requested container |
 
 ### Examples
 ```cs
