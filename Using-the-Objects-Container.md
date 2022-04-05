@@ -16,13 +16,25 @@ All game objects you reference inside of the 'Move To Objects Container' compone
 
 ### Step one
 
-<img src="https://drive.google.com/uc?export=view&id=1k5t7RnK8vFQuA9ql3tEokkM8Yn1gYooE" width="698" height="443" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=10laiKV2vb6C2Iy5MPX5uXv1DrNqA7LCY" width="698" height="443" allow="autoplay">
 
 Add the 'Add To Objects Container' component to your game object.
 
 ### Step two
 
-<img src="https://drive.google.com/uc?export=view&id=1AMkzwfVR0s1ooTk4bcgF3ZvudEsnI9VH" width="306" height="516" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1hrvt6wZYa4YDwIOtj1T0r1W0ICichSjV" width="306" height="516" allow="autoplay">
+
+Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
+
+### Step three
+
+<img src="https://drive.google.com/uc?export=view&id=1HPX7ONy1KdiWa0QLbjNG822Zacyz63uo" width="306" height="516" allow="autoplay">
+
+Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
+
+### Step four
+
+<img src="https://drive.google.com/uc?export=view&id=1rRrNn456WIpiefUcc9AGnhzp_-SuisNv" width="306" height="516" allow="autoplay">
 
 Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
 
