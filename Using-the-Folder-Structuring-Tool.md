@@ -32,7 +32,7 @@ Navigate to 'Window/Project Organizer/Setup/Folder Structure'.
 
 ### Step two
 
-<img src="https://drive.google.com/uc?export=view&id=1AMkzwfVR0s1ooTk4bcgF3ZvudEsnI9VH" width="306" height="516" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1YF0kjnU1fWVt81rMAF8k2CRdboWIK7Xt" width="216" height="385" allow="autoplay">
 
 Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
 
