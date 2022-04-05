@@ -54,7 +54,7 @@ It's as simple as that.
 | static ObjectContainer       | GetContainerFolderByName(string name)                               | Returns the object container with the requested name, if one exists |
 | static void                  | MoveGameObjectToContainerFolder(ContainerObject newContainerObject) | Moves the container object into its requested container |
 
-### Examples
+### Example
 ```cs
 private void MyMethod(Transform objectTransform) {
   var newContainerObject = new ContainerObject {
