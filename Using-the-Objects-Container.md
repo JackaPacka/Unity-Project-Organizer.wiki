@@ -6,9 +6,7 @@ An objects container is a runtime game object storage technique that stores game
 
 If you have objects inside of your scene that you'd like stored inside of an object container, you can use the 'Move To Objects Container' component. This will move the object to the specified containers and then automatically destroy itself.
 
-## Component Tutorial
-
-_This is a tutorial on using the 'Move To Objects Container' component._
+## Move To Object Container Tutorial
 
 All game objects you reference inside of the 'Move To Objects Container' component must follow these criteria:
 - Game object must exist inside of the scene
@@ -16,27 +14,29 @@ All game objects you reference inside of the 'Move To Objects Container' compone
 
 ### Step one
 
-<img src="https://drive.google.com/uc?export=view&id=10laiKV2vb6C2Iy5MPX5uXv1DrNqA7LCY" width="698" height="443" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=10laiKV2vb6C2Iy5MPX5uXv1DrNqA7LCY" width="366" height="306" allow="autoplay">
 
 Add the 'Add To Objects Container' component to your game object.
 
 ### Step two
 
-<img src="https://drive.google.com/uc?export=view&id=1hrvt6wZYa4YDwIOtj1T0r1W0ICichSjV" width="306" height="516" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1hrvt6wZYa4YDwIOtj1T0r1W0ICichSjV" width="202" height="96" allow="autoplay">
 
-Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
+Press the plus icon to add an entry.
 
 ### Step three
 
-<img src="https://drive.google.com/uc?export=view&id=1HPX7ONy1KdiWa0QLbjNG822Zacyz63uo" width="306" height="516" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1HPX7ONy1KdiWa0QLbjNG822Zacyz63uo" width="508" height="293" allow="autoplay">
 
-Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
+- Select the name of the container. If a container by that name already exists, the game object will be added to the preexisting container
+- Assign the transform of the game object you'd like to move
+- Select if the object should be persistent. Persistent objects will not be destroyed when the scene is changed
 
 ### Step four
 
-<img src="https://drive.google.com/uc?export=view&id=1rRrNn456WIpiefUcc9AGnhzp_-SuisNv" width="306" height="516" allow="autoplay">
+<img src="https://drive.google.com/uc?export=view&id=1rRrNn456WIpiefUcc9AGnhzp_-SuisNv" width="503" height="284" allow="autoplay">
 
-Select all of the folders you'd like to have set up and click on 'Setup structure'. This will automatically create all of the folders for you.
+Add as many entries as you'd like by pressing the plus icon.
 
 ### All done
 
