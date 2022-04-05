@@ -6,7 +6,7 @@ An objects container is a runtime game object storage method that stores game ob
 
 If you have objects inside of your scene that you'd like stored inside of an object container, you can use the 'Move To Objects Container' component. This will move the object to the specified containers and then automatically destroy itself.
 
-## Move To Object Container Tutorial
+## Move To Object Container Component Tutorial
 
 All game objects you reference inside of the 'Move To Objects Container' component must follow these criteria:
 - Game object must exist inside of the scene
